@@ -1,6 +1,1 @@
-import pytest
-
-
-def test_placeholder():
-    # remove this and add your tests
-    assert True
+# Placeholder removed - see test_normalizers.py, test_sync_service.py, test_api.py
